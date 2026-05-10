@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuickQuote Landing Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <h2>QuickQuote</h2>
+      <a href="#contact">Get Started</a>
+    </nav>
+
+    <div class="hero-content">
+      <h1>Simple quote requests for small businesses</h1>
+      <p>
+        Help customers request prices, services, or appointments without calling.
+        Perfect for cleaners, landscapers, detailers, barbers, and contractors.
+      </p>
+      <a href="#contact" class="btn">Request a Quote</a>
+    </div>
+  </header>
+
+  <section class="features">
+    <h2>What This Solves</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>No More Missed Calls</h3>
+        <p>Customers can submit details anytime, even after business hours.</p>
+      </div>
+
+      <div class="card">
+        <h3>Cleaner Leads</h3>
+        <p>Get name, service type, budget, and contact info in one place.</p>
+      </div>
+
+      <div class="card">
+        <h3>Faster Replies</h3>
+        <p>Business owners can respond with pricing much faster.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Request a Quote</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Email Address" required />
+      <select required>
+        <option value="">Choose a Service</option>
+        <option>Cleaning</option>
+        <option>Lawn Care</option>
+        <option>Car Detailing</option>
+        <option>Website Help</option>
+      </select>
+      <textarea placeholder="Tell us what you need"></textarea>
+      <button type="submit">Submit Request</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>Portfolio project by Moonlight Tech Studios</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #090914;
+  color: white;
+  line-height: 1.6;
+}
+
+.hero {
+  min-height: 100vh;
+  padding: 30px;
+  background: linear-gradient(135deg, #090914, #181636, #25124d);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h2 {
+  color: #d7c7ff;
+}
+
+nav a,
+.btn {
+  background: #8b5cf6;
+  color: white;
+  text-decoration: none;
+  padding: 12px 22px;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.hero-content {
+  max-width: 700px;
+  margin-top: 160px;
+}
+
+.hero-content h1 {
+  font-size: 56px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 20px;
+  color: #d6d3e8;
+  margin-bottom: 30px;
+}
+
+.features {
+  padding: 80px 30px;
+  text-align: center;
+}
+
+.features h2,
+.contact h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #15152a;
+  padding: 30px;
+  border-radius: 18px;
+  width: 300px;
+  box-shadow: 0 0 25px rgba(139, 92, 246, 0.15);
+}
+
+.card h3 {
+  color: #c4b5fd;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #cfcce0;
+}
+
+.contact {
+  padding: 80px 30px;
+  background: #0f0f1f;
+  text-align: center;
+}
+
+form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input,
+select,
+textarea {
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+textarea {
+  min-height: 130px;
+}
+
+button {
+  background: #8b5cf6;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 30px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover,
+.btn:hover,
+nav a:hover {
+  background: #a78bfa;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #aaa;
+}
+
+@media (max-width: 700px) {
+  .hero-content h1 {
+    font-size: 40px;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .hero-content {
+    margin-top: 100px;
+  }
+}
